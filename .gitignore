@@ -1,0 +1,29 @@
+# Java
+todo-backend/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Maven
+todo-backend/.mvn/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Node
+front/node_modules/
+front/build/
+front/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+front/front.log
